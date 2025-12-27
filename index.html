@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>RUSLI Transportasi Darat</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body {
+  font-family: 'Roboto', sans-serif;
+  margin:0; padding:0; background:#f4f6f8;
+  overflow-x:hidden;
+}
+header {
+  background: linear-gradient(90deg, #2b7cff, #1e5fd8);
+  color:#fff; text-align:center; padding:40px 10px; position:relative;
+  animation: slideDown 1s ease-out;
+}
+@keyframes slideDown {
+  0% { transform: translateY(-50px); opacity:0; }
+  100% { transform: translateY(0); opacity:1; }
+}
+header img.logo {
+  position:absolute; left:20px; top:20px; width:60px; height:auto;
+  animation: rotateLogo 3s linear infinite;
+}
+@keyframes rotateLogo {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+header h1 { margin:0; font-size:32px; }
+header p { margin:5px 0 0; font-size:16px; }
+.container { max-width:900px; margin:30px auto; padding:20px; }
+h2 { color:#333; text-align:center; margin-bottom:20px; }
+.services { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+.service {
+  flex:1 1 260px; background:#fff; border-radius:12px;
+  box-shadow:0 6px 15px rgba(0,0,0,0.1); overflow:hidden; transition: transform 0.3s;
+}
+.service:hover { transform: translateY(-8px); }
+.service img { width:100%; display:block; transition: transform 0.3s; }
+.service img:hover { transform: scale(1.05); }
+.service h3 { margin:10px 15px 5px; font-size:20px; display:flex; align-items:center; gap:8px; }
+.service p { margin:0 15px 15px; font-size:14px; color:#444; }
+.icon { font-size:22px; }
+.service1 { border-top:4px solid #2b7cff; }
+.service2 { border-top:4px solid #25d366; }
+.service3 { border-top:4px solid #ff8c42; }
+.btn-wa {
+  display:block; text-align:center; padding:16px; background:#25D366; color:#fff;
+  text-decoration:none; border-radius:12px; font-weight:bold; width:250px; margin:30px auto;
+  transition: background 0.2s, transform 0.2s;
+}
+.btn-wa:hover { background:#1ebe5d; transform: scale(1.05); }
+.map { margin:30px 0; text-align:center; }
+footer { text-align:center; font-size:12px; color:#888; margin:20px 0; }
+</style>
+</head>
+<body>
+
+<header>
+  <!-- Ganti src dengan logo asli ular membelit roda -->
+  <img src="logo-ular.png" alt="Logo RUSLI" class="logo">
+  <h1>RUSLI Transportasi Darat</h1>
+  <p>Muara Medak & Bayung Lencir – Siap Melayani 24 Jam</p>
+</header>
+
+<div class="container">
+  <h2>Layanan Kami</h2>
+  <div class="services">
+    <div class="service service1">
+      <h3><span class="icon">👪</span> Mobil Pribadi</h3>
+      <img src="mobil-pribadi.jpg" alt="Mobil Pribadi">
+      <p>Travel keluarga, antar melahirkan, dll. Siap melayani 24 jam.</p>
+    </div>
+    <div class="service service2">
+      <h3><span class="icon">📦</span> Mobil Traga</h3>
+      <img src="mobil-traga.jpg" alt="Mobil Traga">
+      <p>Angkut barang logistik. Melayani sesuai jadwal (tidak 24 jam).</p>
+    </div>
+    <div class="service service3">
+      <h3><span class="icon">🌴</span> Mobil Truk</h3>
+      <img src="truk-sawit.jpg" alt="Truk Sawit">
+      <p>Angkut buah sawit ke pabrik. Melayani sesuai jadwal.</p>
+    </div>
+  </div>
+
+  <a class="btn-wa"
+     href="https://wa.me/6282289555131?text=Halo%2C%20saya%20mau%20info%20jasa%20RUSLI"
+     target="_blank">
+     Hubungi via WhatsApp
+  </a>
+
+  <div class="map">
+    <h2>Lokasi Layanan</h2>
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3973.123456789!2d104.123456!3d-2.123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e3a123456789abc%3A0x123456789abcdef!2sMuara%20Medak%2C%20Indonesia!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid" 
+      width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+</div>
+
+<footer>
+  © 2025 RUSLI Transportasi Darat – Semua hak dilindungi
+</footer>
+
+</body>
+</html>
